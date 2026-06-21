@@ -1,0 +1,4 @@
+file 'C:/Users/Dani/Desktop/SACADO_DSML/Minutar/CTF_BCN_G7_B5_G10/1.avi'
+file 'C:/Users/Dani/Desktop/SACADO_DSML/Minutar/CTF_BCN_G7_B5_G10/2.avi'
+file 'C:/Users/Dani/Desktop/SACADO_DSML/Minutar/CTF_BCN_G7_B5_G10/3.avi'
+file 'C:/Users/Dani/Desktop/SACADO_DSML/Minutar/CTF_BCN_G7_B5_G10/4.avi'

@@ -1,0 +1,4 @@
+file 'C:/Users/aalon/Desktop/videosMin/1.avi'
+file 'C:/Users/aalon/Desktop/videosMin/2.avi'
+file 'C:/Users/aalon/Desktop/videosMin/3.avi'
+file 'C:/Users/aalon/Desktop/videosMin/4.avi'

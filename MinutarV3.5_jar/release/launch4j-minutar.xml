@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <headerType>gui</headerType>
+  <jar>..\dist\Minutar_fat.jar</jar>
+  <outfile>portable-legacy\Minutar.exe</outfile>
+  <errTitle>Minutar</errTitle>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl>https://java.com/download</downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <jre>
+    <path>jre</path>
+    <minVersion>1.8.0</minVersion>
+  </jre>
+</launch4jConfig>

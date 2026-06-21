@@ -1,0 +1,9 @@
+Cartel personaje con precio
+Cartel personaje sin precio
+Cartel precio
+Dependiente
+Etiqueta precio
+Prenda
+Pantalla
+Cartel promoción
+Otra cartelería
